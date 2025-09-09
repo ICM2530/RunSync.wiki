@@ -1,0 +1,42 @@
+# WIKI - RUNSYNC
+Nombre del proyecto: Run Sync
+## Descripción del proyecto
+Hoy en día más personas están haciendo ejercicio, una de las maneras de hacerlo es a través del running por ello pensamos en una app para combinar deporte, turismo y eventos deportivos en una sola app. 
+## Estructura de costos 
+1. Desarrollo
+2. Sensores
+3. Apis 
+4. Marketing digital 
+5. Equipo de diseño y desarrollo
+## Lenguajes implementados
+* _Android Studio: Entorno de desarrollo._
+* _Kotlin: lenguaje Programación._
+* _Jetpack Compose: Creación de interfaces modernas y reactivas._
+* _GitHub: Control de versiones y colaboración en equipo._
+* _Figma: Diseño de mockups._
+## Nuestra Propuesta de valor
+**"Corre, explora y compite: la app que te guía por rutas turísticas de Bogotá, mide tu rendimiento y te conecta con maratones oficiales."**
+## Diagrama de clases
+<img width="821" height="433" alt="image" src="https://github.com/user-attachments/assets/288224ee-c073-402d-9244-89fa4d80e291" />
+## Hardware implementado
+<img width="806" height="365" alt="image" src="https://github.com/user-attachments/assets/e68e9e23-09cc-4ad9-8d89-a8712fcae41f" />
+
+## Mockups
+
+_Link:https://www.figma.com/design/5vMlgMaUBRWbHSMg1HpJ5b/Mockups-Movil?node-id=0-1&p=f&t=DonUeKJ8c5juenhk-0_
+
+<img width="486" height="533" alt="image" src="https://github.com/user-attachments/assets/2444a825-9bd2-4843-b17a-fd66c5dd3c67" />
+<img width="420" height="529" alt="image" src="https://github.com/user-attachments/assets/571dc723-27a5-43d2-befe-06916025386f" />
+<img width="481" height="531" alt="image" src="https://github.com/user-attachments/assets/025d2c0c-c1eb-453b-9ca0-8ecb66998895" />
+
+## Historias de usuario
+
+### Seccion 1
+
+### Seccion 2
+
+### Seccion 3
+
+### Seccion 4
+
+### Seccion 5
