@@ -18,6 +18,7 @@ Hoy en día más personas están haciendo ejercicio, una de las maneras de hacer
 **"Corre, explora y compite: la app que te guía por rutas turísticas de Bogotá, mide tu rendimiento y te conecta con maratones oficiales."**
 ## Diagrama de clases
 <img width="821" height="433" alt="image" src="https://github.com/user-attachments/assets/288224ee-c073-402d-9244-89fa4d80e291" />
+
 ## Hardware implementado
 <img width="806" height="365" alt="image" src="https://github.com/user-attachments/assets/e68e9e23-09cc-4ad9-8d89-a8712fcae41f" />
 
