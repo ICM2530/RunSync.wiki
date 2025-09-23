@@ -44,4 +44,8 @@ _Link:https://www.figma.com/design/5vMlgMaUBRWbHSMg1HpJ5b/Mockups-Movil?node-id=
 <img width="1324" height="467" alt="image" src="https://github.com/user-attachments/assets/0d4395ea-27ac-49b3-91f5-5c5e44271f24" />
 <img width="1342" height="486" alt="image" src="https://github.com/user-attachments/assets/623b2420-9392-43ae-a8a8-ba59d75dbc51" />
 <img width="1368" height="474" alt="image" src="https://github.com/user-attachments/assets/d0a5e5ff-9fdd-4bc6-95e2-bbb0614039ad" />
+<img width="1308" height="457" alt="image" src="https://github.com/user-attachments/assets/0d175d9b-b380-4366-8d11-463d2dcaaa38" />
+<img width="1320" height="498" alt="image" src="https://github.com/user-attachments/assets/0cc1006a-fdae-4372-85ac-a241d3a55c4d" />
+<img width="1312" height="471" alt="image" src="https://github.com/user-attachments/assets/ec627ee9-566c-4106-8251-e8b2fae7fcc3" />
 
+###Proximas HU en construccion ...
