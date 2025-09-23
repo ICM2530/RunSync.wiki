@@ -33,6 +33,10 @@ _Link:https://www.figma.com/design/5vMlgMaUBRWbHSMg1HpJ5b/Mockups-Movil?node-id=
 ## Historias de usuario
 
 ### Seccion 1
+<img width="1087" height="519" alt="image" src="https://github.com/user-attachments/assets/67eb7579-2999-43c2-b9b5-0fd2fec6d18f" />
+<img width="1092" height="519" alt="image" src="https://github.com/user-attachments/assets/9be09259-797d-44bb-b72a-8e7301e85780" />
+<img width="1074" height="404" alt="image" src="https://github.com/user-attachments/assets/8e8a9dad-1501-4137-8acf-83236fdfca73" />
+
 
 ### Seccion 2
 
