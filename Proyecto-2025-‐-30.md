@@ -36,6 +36,8 @@ _Link:https://www.figma.com/design/5vMlgMaUBRWbHSMg1HpJ5b/Mockups-Movil?node-id=
 <img width="1087" height="519" alt="image" src="https://github.com/user-attachments/assets/67eb7579-2999-43c2-b9b5-0fd2fec6d18f" />
 <img width="1092" height="519" alt="image" src="https://github.com/user-attachments/assets/9be09259-797d-44bb-b72a-8e7301e85780" />
 <img width="1074" height="404" alt="image" src="https://github.com/user-attachments/assets/8e8a9dad-1501-4137-8acf-83236fdfca73" />
+<img width="1068" height="530" alt="image" src="https://github.com/user-attachments/assets/ffe46951-a9a5-47d0-a1ac-0b72da691387" />
+<img width="1074" height="592" alt="image" src="https://github.com/user-attachments/assets/0ef43dee-2d8b-4a65-93cb-b0cd05285ea6" />
 
 
 ### Seccion 2
