@@ -32,18 +32,16 @@ _Link:https://www.figma.com/design/5vMlgMaUBRWbHSMg1HpJ5b/Mockups-Movil?node-id=
 
 ## Historias de usuario
 
-### Seccion 1
 <img width="1087" height="519" alt="image" src="https://github.com/user-attachments/assets/67eb7579-2999-43c2-b9b5-0fd2fec6d18f" />
 <img width="1092" height="519" alt="image" src="https://github.com/user-attachments/assets/9be09259-797d-44bb-b72a-8e7301e85780" />
 <img width="1074" height="404" alt="image" src="https://github.com/user-attachments/assets/8e8a9dad-1501-4137-8acf-83236fdfca73" />
 <img width="1068" height="530" alt="image" src="https://github.com/user-attachments/assets/ffe46951-a9a5-47d0-a1ac-0b72da691387" />
 <img width="1074" height="592" alt="image" src="https://github.com/user-attachments/assets/0ef43dee-2d8b-4a65-93cb-b0cd05285ea6" />
+<img width="1074" height="411" alt="image" src="https://github.com/user-attachments/assets/88bac3a2-2bad-4bc3-b526-8a9f4b107768" />
+<img width="1067" height="312" alt="image" src="https://github.com/user-attachments/assets/58a2252c-e933-481d-a9fb-4e7669817dd0" />
+<img width="1447" height="519" alt="image" src="https://github.com/user-attachments/assets/969ddce9-a874-450a-81bd-4ae1e61931c9" />
+<img width="1326" height="482" alt="image" src="https://github.com/user-attachments/assets/d515b9f6-0bfd-43ff-b090-f773736df6ad" />
+<img width="1324" height="467" alt="image" src="https://github.com/user-attachments/assets/0d4395ea-27ac-49b3-91f5-5c5e44271f24" />
+<img width="1342" height="486" alt="image" src="https://github.com/user-attachments/assets/623b2420-9392-43ae-a8a8-ba59d75dbc51" />
+<img width="1368" height="474" alt="image" src="https://github.com/user-attachments/assets/d0a5e5ff-9fdd-4bc6-95e2-bbb0614039ad" />
 
-
-### Seccion 2
-
-### Seccion 3
-
-### Seccion 4
-
-### Seccion 5
