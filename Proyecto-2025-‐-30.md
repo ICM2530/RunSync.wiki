@@ -49,3 +49,6 @@ _Link:https://www.figma.com/design/5vMlgMaUBRWbHSMg1HpJ5b/Mockups-Movil?node-id=
 <img width="1312" height="471" alt="image" src="https://github.com/user-attachments/assets/ec627ee9-566c-4106-8251-e8b2fae7fcc3" />
 
 ### Proximas HU en construccion ...
+
+### Referencias para hacer los sensores: 
+* _Comando de voz: https://www.geeksforgeeks.org/kotlin/speech-to-text-application-in-android-using-jetpack-compose/_
