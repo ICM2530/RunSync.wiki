@@ -48,8 +48,10 @@ _Link:https://www.figma.com/design/5vMlgMaUBRWbHSMg1HpJ5b/Mockups-Movil?node-id=
 
 
 ### Diagrama de clases actualizado
-(falta ponerlo)
-<img width="821" height="433" alt="image" src="https://github.com/user-attachments/assets/288224ee-c073-402d-9244-89fa4d80e291" />
+_Link:https://www.mermaidchart.com/app/projects/799e8d26-c86a-4c9d-8069-bc1acedcd7b8/diagrams/55a43464-9ed4-468e-a2a5-ef867ee6125c/share/invite/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkb2N1bWVudElEIjoiNTVhNDM0NjQtOWVkNC00NjhlLWEyYTUtZWY4NjdlZTYxMjVjIiwiYWNjZXNzIjoiRWRpdCIsImlhdCI6MTc2MTExMDU5Mn0.67DSgcyhxy7eGZNYGervOt8jcUENx-UKGrQUvqhAkWU_
+
+<img width="1140" height="716" alt="image" src="https://github.com/user-attachments/assets/ac919d63-9eba-487e-af1b-4a6282ccbbcd" />
+
 
 ## Hardware y sensores
 <img width="806" height="365" alt="image" src="https://github.com/user-attachments/assets/e68e9e23-09cc-4ad9-8d89-a8712fcae41f" />
