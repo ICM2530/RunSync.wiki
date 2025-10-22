@@ -62,6 +62,7 @@ Para el desarrollo del mapa nos basamos en las diapositivas de la sesión “Map
 
 * Mapa: 
 <img width="196" height="439" alt="image" src="https://github.com/user-attachments/assets/e6d1633d-f3b6-4e93-948f-aab8cd8f0ce2" />
+(Imagen tomada de la clase de mapas)
 
 El mapa fue implementado utilizando Google Maps Compose.
 
@@ -76,6 +77,7 @@ Los marcadores se implementaron con MarkerState, agregando títulos y descripcio
 
 * Rutas: 
 <img width="215" height="434" alt="image" src="https://github.com/user-attachments/assets/3852b5db-a4bd-4784-b0ed-92291460542e" />
+(Imagen tomada de la clase de mapas)
 
 En el desarrollo de las rutas, se utilizó la API de Google Maps Directions (https://maps.googleapis.com/maps/api/), que permite calcular y visualizar rutas entre diferentes puntos marcados en el mapa.
 
