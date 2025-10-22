@@ -50,7 +50,8 @@ _Link:https://www.figma.com/design/5vMlgMaUBRWbHSMg1HpJ5b/Mockups-Movil?node-id=
 
 ### Proximas HU en construccion ...
 
-### Referencias para hacer los sensores: 
+### Referencias para hacer los sensores, firebase, imagenes: 
 * _Comando de voz: https://www.geeksforgeeks.org/kotlin/speech-to-text-application-in-android-using-jetpack-compose/_
 * _CodigoQR: https://cursokotlin.com/zxing-leer-qr-codigos-de-barras-en-kotlin/_
 * _GeneradorQR: https://www.youtube.com/watch?v=GdjmMWgEGJ0_
+* _ImagenesURL: https://youtu.be/_Hi65hkeAXI?si=h4T9aTimQozkbn0E_
