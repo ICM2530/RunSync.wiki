@@ -55,3 +55,4 @@ _Link:https://www.figma.com/design/5vMlgMaUBRWbHSMg1HpJ5b/Mockups-Movil?node-id=
 * _CodigoQR: https://cursokotlin.com/zxing-leer-qr-codigos-de-barras-en-kotlin/_
 * _GeneradorQR: https://www.youtube.com/watch?v=GdjmMWgEGJ0_
 * _ImagenesURL: https://youtu.be/_Hi65hkeAXI?si=h4T9aTimQozkbn0E_
+* _Estadisticas: https://youtu.be/_Hi65hkeAXI?si=h4T9aTimQozkbn0E_
