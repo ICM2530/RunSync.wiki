@@ -94,4 +94,5 @@ A través de Firebase se gestionan tanto la creación de nuevos usuarios como el
 * _CodigoQR: https://cursokotlin.com/zxing-leer-qr-codigos-de-barras-en-kotlin/_
 * _GeneradorQR: https://www.youtube.com/watch?v=GdjmMWgEGJ0_
 * _ImagenesURL: https://youtu.be/_Hi65hkeAXI?si=h4T9aTimQozkbn0E_
-* _Estadisticas: https://youtu.be/_Hi65hkeAXI?si=h4T9aTimQozkbn0E_ , https://www.youtube.com/watch?v=CJk0Jc_Ix7s
+* _Estadisticas: https://youtu.be/_Hi65hkeAXI?si=h4T9aTimQozkbn0E_ , https://www.youtube.com/watch?v=CJk0Jc_Ix7s_
+* _SensorContarPaso: (SensorService): https://github.com/EdgarInfantes/FitnessTracker_
