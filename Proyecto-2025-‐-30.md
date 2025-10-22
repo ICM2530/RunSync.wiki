@@ -54,7 +54,6 @@ _Link:https://www.mermaidchart.com/app/projects/799e8d26-c86a-4c9d-8069-bc1acedc
 
 
 ## Hardware y sensores
-<img width="806" height="365" alt="image" src="https://github.com/user-attachments/assets/e68e9e23-09cc-4ad9-8d89-a8712fcae41f" />
 
 * GPS: Fue empleado para obtener la posición del usuario en tiempo real y mostrarla en el mapa, esencial para la navegación y registro de recorridos.
 * Luminosidad: Fue implementado con el fin de cambiar dinámicamente el estilo del mapa (claro u oscuro) dependiendo de las condiciones de luz del entorno, mejorando la experiencia visual durante el uso diurno o nocturno.
