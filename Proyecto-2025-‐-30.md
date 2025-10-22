@@ -53,3 +53,4 @@ _Link:https://www.figma.com/design/5vMlgMaUBRWbHSMg1HpJ5b/Mockups-Movil?node-id=
 ### Referencias para hacer los sensores: 
 * _Comando de voz: https://www.geeksforgeeks.org/kotlin/speech-to-text-application-in-android-using-jetpack-compose/_
 * _CodigoQR: https://cursokotlin.com/zxing-leer-qr-codigos-de-barras-en-kotlin/_
+* _GeneradorQR: https://www.youtube.com/watch?v=GdjmMWgEGJ0_
